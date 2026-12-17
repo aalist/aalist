@@ -32,21 +32,21 @@ I am developing a public portfolio covering predictive analytics, generative AI,
 | Cloud & MLOps | AWS, SageMaker, Azure ML, MLflow, Docker, Kubernetes, GitHub Actions, CI/CD |
 | Business Intelligence | Power BI, Tableau, DAX, clinical KPIs |
 
-## Portfolio Roadmap
+## Portfolio Projects
 
-The following are planned public portfolio implementations, not links to completed repositories. Each project will include reproducible code, documentation, and evaluation where applicable.
+Six educational implementations with runnable Python code and synthetic data are available in the [portfolio directory](projects/README.md).
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| Python & SQL for AI Engineering | Data processing, database queries, REST APIs | Planned |
-| Patient Risk & Readmission Prediction | Classification, XGBoost, Random Forest, model evaluation | Planned |
-| Clinical Insights Dashboard | NLP, BERT, TF-IDF, Python, SQL, Power BI | Planned |
-| Healthcare Document RAG Assistant | LangChain, embeddings, vector search, grounded responses | Planned |
-| Scalable Healthcare Data Pipeline | PySpark, Databricks, ETL, data quality | Planned |
-| End-to-End MLOps Pipeline | MLflow, Docker, automated testing, CI/CD, monitoring | Planned |
+| [Python & SQL for AI Engineering](projects/python_sql/) | SQLite, SQL, FastAPI | Demo code available |
+| [Patient Risk & Readmission Prediction](projects/patient_risk/) | Logistic regression, Random Forest, held-out evaluation | Demo code available |
+| [Clinical NLP Analytics](projects/clinical_nlp/) | TF-IDF, text classification, theme counts | Demo code available |
+| [Healthcare Document RAG Assistant](projects/healthcare_rag/) | Sparse-vector retrieval, sources, optional LLM | Demo code available |
+| [Healthcare Data Pipeline](projects/data_pipeline/) | Pandas ETL, optional PySpark | Demo code available |
+| [MLOps Pipeline](projects/mlops/) | Model artifacts, FastAPI, Docker, optional MLflow | Demo code available |
 | AWS AI Application | Cloud-based AI inference and deployment | Planned |
 
-Public portfolio projects will use public or synthetic data, with no confidential employer code, patient records, credentials, or API keys.
+See [setup and limitations](projects/README.md) and [automated tests](projects/tests/test_portfolio.py). These are educational demonstrations, not employer work or clinical systems. Only synthetic or public data may be used.
 
 ## Education & Certification
 
