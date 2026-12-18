@@ -1,0 +1,10 @@
+id,text,actual_topic,actual_sentiment,predicted_topic,predicted_sentiment
+1,frustrating appointment delay,wait_time,negative,wait_time,negative
+2,prompt appointment and short wait,wait_time,positive,wait_time,positive
+3,nurse gave helpful clear explanations,communication,positive,communication,positive
+4,doctor gave confusing answers,communication,negative,communication,negative
+5,duplicate billing charge on invoice,billing,negative,billing,negative
+6,happy with prompt billing correction,billing,positive,wait_time,positive
+7,unacceptable wait before the appointment,wait_time,negative,wait_time,positive
+8,excellent nurse communication and answers,communication,positive,communication,positive
+9,helpful payment support resolved invoice,billing,positive,billing,positive

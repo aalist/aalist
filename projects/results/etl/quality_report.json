@@ -1,0 +1,7 @@
+{
+  "input_rows": 6,
+  "rejected": 2,
+  "duplicate_events_removed": 1,
+  "silver_rows": 3,
+  "gold_units": 6
+}

@@ -1,0 +1,3 @@
+record_id,event_date,status,units,reason
+,2026-01-01,received,1,missing_id
+A004,2026-01-01,received,-1,invalid_units

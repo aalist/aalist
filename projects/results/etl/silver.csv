@@ -1,0 +1,4 @@
+record_id,event_date,status,units
+A003,2026-01-01,processed,3
+A002,2026-01-01,received,1
+A001,2026-01-02,processed,2

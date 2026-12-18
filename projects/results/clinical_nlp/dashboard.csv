@@ -1,0 +1,7 @@
+predicted_topic,predicted_sentiment,feedback_count
+billing,negative,1
+billing,positive,1
+communication,negative,1
+communication,positive,2
+wait_time,negative,1
+wait_time,positive,3

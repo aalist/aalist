@@ -1,0 +1,28 @@
+{
+  "data": "synthetic",
+  "train_rows": 2250,
+  "test_rows": 750,
+  "test_positive_rate": 0.36933333333333335,
+  "selected_by_training_cv": "logistic",
+  "models": {
+    "logistic": {
+      "cv_roc_auc": 0.7431924039598522,
+      "parameters": {
+        "logisticregression__C": 0.1
+      },
+      "test_roc_auc": 0.7280474122468917,
+      "test_average_precision": 0.6057734700575532,
+      "test_brier": 0.1991184839926914
+    },
+    "random_forest": {
+      "cv_roc_auc": 0.738035378877944,
+      "parameters": {
+        "max_depth": 6,
+        "min_samples_leaf": 15
+      },
+      "test_roc_auc": 0.7239259355370513,
+      "test_average_precision": 0.5973394870313542,
+      "test_brier": 0.19991820491269857
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "accuracy": 0.8888888888888888,
+    "macro_f1": 0.8857142857142857,
+    "labels": [
+      "billing",
+      "communication",
+      "wait_time"
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        3
+      ]
+    ]
+  },
+  "sentiment": {
+    "accuracy": 0.8888888888888888,
+    "macro_f1": 0.8831168831168831,
+    "labels": [
+      "negative",
+      "positive"
+    ],
+    "confusion_matrix": [
+      [
+        3,
+        1
+      ],
+      [
+        0,
+        5
+      ]
+    ]
+  }
+}

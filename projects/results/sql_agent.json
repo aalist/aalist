@@ -1,0 +1,15 @@
+{
+  "status": "ok",
+  "intent": "revenue_by_region",
+  "sql": "SELECT region, ROUND(SUM(amount),2) AS revenue FROM sales GROUP BY region ORDER BY revenue DESC",
+  "rows": [
+    {
+      "region": "West",
+      "revenue": 250.0
+    },
+    {
+      "region": "East",
+      "revenue": 200.0
+    }
+  ]
+}

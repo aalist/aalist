@@ -34,17 +34,19 @@ I am developing a public portfolio covering predictive analytics, generative AI,
 
 ## Portfolio Projects
 
-Six educational implementations with runnable Python code and synthetic data are available in the [portfolio directory](projects/README.md).
+Six core AI engineering projects and one SQL foundation demo are available in the [portfolio directory](projects/README.md). Each core project has runnable code, a dedicated README, and local validation.
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Python & SQL for AI Engineering](projects/python_sql/) | SQLite, SQL, FastAPI | Demo code available |
-| [Patient Risk & Readmission Prediction](projects/patient_risk/) | Logistic regression, Random Forest, held-out evaluation | Demo code available |
-| [Clinical NLP Analytics](projects/clinical_nlp/) | TF-IDF, text classification, theme counts | Demo code available |
-| [Healthcare Document RAG Assistant](projects/healthcare_rag/) | Sparse-vector retrieval, sources, optional LLM | Demo code available |
-| [Healthcare Data Pipeline](projects/data_pipeline/) | Pandas ETL, optional PySpark | Demo code available |
-| [MLOps Pipeline](projects/mlops/) | Model artifacts, FastAPI, Docker, optional MLflow | Demo code available |
-| AWS AI Application | Cloud-based AI inference and deployment | Planned |
+| [Clinical Text & Patient Sentiment Analytics](projects/clinical_nlp/) | NLP, TF-IDF, SQLite, dashboard CSVs; optional BERT | Tested demo |
+| [Patient Risk & Readmission Prediction](projects/patient_risk/) | Random Forest, logistic regression, cross-validation; optional XGBoost | Tested demo |
+| [Healthcare Document RAG Assistant](projects/healthcare_rag/) | Retrieval, citations, abstention and retrieval evaluation | Tested offline demo |
+| [AI SQL Analytics Assistant](projects/ai_sql_agent/) | Read-only SQL, intent routing, FastAPI; optional LLM routing | Tested offline demo |
+| [Healthcare Data Engineering Pipeline](projects/data_pipeline/) | Bronze/silver/gold ETL, data quality, deterministic exports | Tested pandas demo |
+| [MLOps Pipeline](projects/mlops/) | Model artifacts, REST API, operational metrics, Docker configuration | Tested local API |
+| [Python & SQL Foundations](projects/python_sql/) | Parameterized SQL, SQLite and FastAPI | Tested demo |
+
+[View reproduced evaluation outputs](projects/results/README.md). Optional dependencies and cloud integrations are documented but not verified in this run.
 
 See [setup and limitations](projects/README.md) and [automated tests](projects/tests/test_portfolio.py). These are educational demonstrations, not employer work or clinical systems. Only synthetic or public data may be used.
 

@@ -1,0 +1,83 @@
+{
+  "hit_at_2": 1.0,
+  "mrr": 1.0,
+  "abstention_accuracy": 1.0,
+  "cases": [
+    {
+      "question": "How do I book a routine appointment?",
+      "expected": "S1",
+      "retrieved": [
+        "S1"
+      ],
+      "mode": "extractive"
+    },
+    {
+      "question": "Who confirms available appointment times?",
+      "expected": "S1",
+      "retrieved": [
+        "S1"
+      ],
+      "mode": "extractive"
+    },
+    {
+      "question": "Who handles a duplicate payment or invoice?",
+      "expected": "S2",
+      "retrieved": [
+        "S2"
+      ],
+      "mode": "extractive"
+    },
+    {
+      "question": "How do I correct an invoice charge?",
+      "expected": "S2",
+      "retrieved": [
+        "S2"
+      ],
+      "mode": "extractive"
+    },
+    {
+      "question": "Who may access records?",
+      "expected": "S3",
+      "retrieved": [
+        "S3"
+      ],
+      "mode": "extractive"
+    },
+    {
+      "question": "Can staff share credentials in public channels?",
+      "expected": "S3",
+      "retrieved": [
+        "S3"
+      ],
+      "mode": "extractive"
+    },
+    {
+      "question": "How are demonstration samples labeled?",
+      "expected": "S4",
+      "retrieved": [
+        "S4"
+      ],
+      "mode": "extractive"
+    },
+    {
+      "question": "Where should sample receipt be recorded?",
+      "expected": "S4",
+      "retrieved": [
+        "S4"
+      ],
+      "mode": "extractive"
+    },
+    {
+      "question": "Who won the world cup?",
+      "expected": null,
+      "retrieved": [],
+      "mode": "abstain"
+    },
+    {
+      "question": "How far away is the moon?",
+      "expected": null,
+      "retrieved": [],
+      "mode": "abstain"
+    }
+  ]
+}
